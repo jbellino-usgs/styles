@@ -111,10 +111,6 @@
               </group>
               <group prefix=" ">
                 <text term="at"/>
-                <text variable="container-title" prefix=" "/>
-              </group>
-              <group prefix=" ">
-                <text term="at"/>
                 <text variable="URL" prefix=" "/>
               </group>
             </group>
