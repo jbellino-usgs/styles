@@ -202,7 +202,7 @@
             <text variable="volume" prefix="v. "/>
             <text variable="issue" prefix="no. "/>
             <text variable="page" prefix="p. "/>
-            <text variable="DOI"/>
+            <text variable="DOI" prefix="https://doi.org/"/>
           </group>
         </else>
       </choose>
